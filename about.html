@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Wrenfield Academy</title>
+<meta name="description" content="Learn about Wrenfield Academy's coaching team of former admissions officers and senior examiners.">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          navy: '#0A192F',
+          'navy-soft': '#132642',
+          gold: '#D4AF37',
+          'gold-soft': '#E8CE7B',
+          cream: '#F8F7F4',
+          ink: '#1C2733',
+        },
+        fontFamily: {
+          display: ['"Playfair Display"', 'serif'],
+          body: ['"Inter"', 'sans-serif'],
+        },
+        maxWidth: {
+          content: '1200px',
+        },
+      },
+    },
+  };
+</script>
+
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="font-body bg-cream text-ink">
+
+<!-- ================= NAV ================= -->
+<header id="site-nav" class="site-nav fixed top-0 left-0 right-0 z-40 transition-shadow duration-300">
+  <div class="max-w-content mx-auto px-6 lg:px-10 flex items-center justify-between h-20">
+    <a href="index.html" class="flex items-center gap-3">
+      <svg class="wren-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M6 24C6 24 10 14 20 14C26 14 30 17 34 16C34 16 31 20 27 21C27 21 29 27 24 30C24 30 26 24 22 22C18 25 12 26 8 24C8 24 10 20 6 24Z" stroke="#D4AF37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="28" cy="17" r="1" fill="#D4AF37"/>
+      </svg>
+      <span class="font-display text-xl text-cream tracking-wide">Wrenfield <span class="text-gold">Academy</span></span>
+    </a>
+
+    <nav class="hidden md:flex items-center gap-10">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link active">About</a>
+      <a href="courses.html" class="nav-link">Courses</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="hidden md:block">
+      <a href="https://calendly.com/wrenfield-academy/consultation" target="_blank" rel="noopener" class="btn-gold">
+        Book a Call
+      </a>
+    </div>
+
+    <button id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu" class="md:hidden flex flex-col gap-[6px] p-2">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+  </div>
+
+  <div id="mobile-menu" class="md:hidden bg-navy border-t border-gold/10">
+    <nav class="flex flex-col px-6 py-6 gap-5">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link active">About</a>
+      <a href="courses.html" class="nav-link">Courses</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="https://calendly.com/wrenfield-academy/consultation" target="_blank" rel="noopener" class="btn-gold justify-center mt-2">Book a Call</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= PAGE HEADER ================= -->
+<section class="bg-navy pt-40 pb-20">
+  <div class="max-w-content mx-auto px-6 lg:px-10" data-aos="fade-up">
+    <p class="eyebrow mb-6 text-gold-soft">About Wrenfield</p>
+    <h1 class="font-display text-4xl lg:text-5xl text-cream max-w-2xl leading-tight">A small practice, built by people who once said "no" for a living.</h1>
+  </div>
+</section>
+
+<!-- ================= SPLIT LAYOUT 60/40 ================= -->
+<section class="py-24 lg:py-32">
+  <div class="max-w-content mx-auto px-6 lg:px-10">
+    <div class="grid lg:grid-cols-5 gap-14 lg:gap-20 items-center">
+
+      <!-- Text: 60% -->
+      <div class="lg:col-span-3" data-aos="fade-up">
+        <p class="eyebrow mb-6">Our Story</p>
+        <h2 class="font-display text-3xl text-navy leading-tight mb-7">We started Wrenfield because most admissions advice is written for the average applicant.</h2>
+        <div class="space-y-5 text-ink/75 leading-relaxed">
+          <p>Wrenfield Academy was founded in Karachi by a group of former admissions readers, IB examiners, and university writing instructors who had grown tired of watching capable students undersell themselves in a process built to reward the well-coached.</p>
+          <p>We do not run seminars, and we do not sell templates. Every student works privately with a single coach who stays with them from the first diagnostic to the final submitted essay, because a strategy built by committee rarely survives contact with a real application.</p>
+          <p>Our team has read thousands of files from the other side of the desk. We know what a distinguishing application actually looks like, and, more usefully, what it does not.</p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-8 mt-12 pt-10 border-t border-line">
+          <div>
+            <p class="font-display text-3xl text-navy">12</p>
+            <p class="text-sm text-ink/60 mt-1">Coaches, all former admissions staff or examiners</p>
+          </div>
+          <div>
+            <p class="font-display text-3xl text-navy">2013</p>
+            <p class="text-sm text-ink/60 mt-1">Year Wrenfield opened its first cohort</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image: 40% -->
+      <div class="lg:col-span-2" data-aos="fade-up" data-aos-delay="150">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=1974&auto=format&fit=crop"
+               alt="A Wrenfield coach reviewing an application file with a student at a wooden desk"
+               class="w-full h-[560px] object-cover" loading="lazy">
+          <div class="absolute -bottom-6 -left-6 bg-navy px-7 py-5 hidden sm:block">
+            <p class="font-display text-2xl text-gold">17 yrs</p>
+            <p class="text-xs text-cream/60 mt-1 tracking-wide">of admissions coaching</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= VALUES ================= -->
+<section class="py-24 lg:py-32 bg-white border-y border-line">
+  <div class="max-w-content mx-auto px-6 lg:px-10">
+    <div class="max-w-xl mb-16" data-aos="fade-up">
+      <p class="eyebrow mb-6">What We Believe</p>
+      <h2 class="font-display text-3xl lg:text-4xl text-navy leading-tight">Three principles that shape every session.</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-10">
+      <div data-aos="fade-up" data-aos-delay="0">
+        <div class="rule-gold mb-6"></div>
+        <h3 class="font-display text-xl text-navy mb-3">Candor over comfort</h3>
+        <p class="text-ink/70 leading-relaxed">We tell families the truth about a student's chances early, so effort goes where it can actually change the outcome.</p>
+      </div>
+      <div data-aos="fade-up" data-aos-delay="100">
+        <div class="rule-gold mb-6"></div>
+        <h3 class="font-display text-xl text-navy mb-3">The student's own voice</h3>
+        <p class="text-ink/70 leading-relaxed">We edit heavily, but we never write for a student. Admissions officers can tell the difference, and so can we.</p>
+      </div>
+      <div data-aos="fade-up" data-aos-delay="200">
+        <div class="rule-gold mb-6"></div>
+        <h3 class="font-display text-xl text-navy mb-3">Small by design</h3>
+        <p class="text-ink/70 leading-relaxed">We limit each coach's roster so that every student is a name they know well, not a file among hundreds.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="py-24 lg:py-28 bg-navy">
+  <div class="max-w-content mx-auto px-6 lg:px-10 text-center" data-aos="fade-up">
+    <h2 class="font-display text-3xl lg:text-4xl text-cream max-w-xl mx-auto leading-tight">Meet the coach who will work with your student.</h2>
+    <a href="https://calendly.com/wrenfield-academy/consultation" target="_blank" rel="noopener" class="btn-gold mt-9">
+      Book a Call
+    </a>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-navy-soft border-t border-gold/10 py-16">
+  <div class="max-w-content mx-auto px-6 lg:px-10">
+    <div class="grid md:grid-cols-4 gap-10">
+      <div class="md:col-span-2">
+        <a href="index.html" class="flex items-center gap-3 mb-4">
+          <svg class="wren-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M6 24C6 24 10 14 20 14C26 14 30 17 34 16C34 16 31 20 27 21C27 21 29 27 24 30C24 30 26 24 22 22C18 25 12 26 8 24C8 24 10 20 6 24Z" stroke="#D4AF37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="28" cy="17" r="1" fill="#D4AF37"/>
+          </svg>
+          <span class="font-display text-lg text-cream">Wrenfield <span class="text-gold">Academy</span></span>
+        </a>
+        <p class="text-cream/55 text-sm max-w-xs leading-relaxed">Private admissions and academic coaching for students bound for the world's most selective universities.</p>
+      </div>
+      <div>
+        <p class="text-cream text-sm font-semibold mb-4 tracking-wide">Navigate</p>
+        <ul class="space-y-3 text-sm">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="about.html" class="footer-link">About</a></li>
+          <li><a href="courses.html" class="footer-link">Courses</a></li>
+          <li><a href="contact.html" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-cream text-sm font-semibold mb-4 tracking-wide">Contact</p>
+        <ul class="space-y-3 text-sm">
+          <li><a href="mailto:admissions@wrenfieldacademy.com" class="footer-link">admissions@wrenfieldacademy.com</a></li>
+          <li><a href="https://wa.me/1234567890?text=Hi" target="_blank" rel="noopener" class="footer-link">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-cream/10 mt-14 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <p class="text-cream/40 text-xs">© 2026 Wrenfield Academy. All rights reserved.</p>
+      <p class="text-cream/40 text-xs">Designed with restraint.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/1234567890?text=Hi" target="_blank" rel="noopener" class="whatsapp-fab" aria-label="Chat with us on WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.6 6.32A7.85 7.85 0 0 0 12.05 4c-4.37 0-7.92 3.55-7.92 7.92 0 1.4.37 2.76 1.06 3.96L4 20l4.24-1.11a7.9 7.9 0 0 0 3.8.97h.01c4.37 0 7.92-3.55 7.92-7.92 0-2.12-.82-4.11-2.37-5.62Zm-5.55 12.19h-.01a6.58 6.58 0 0 1-3.35-.92l-.24-.14-2.5.66.67-2.44-.16-.25a6.56 6.56 0 0 1-1.01-3.5c0-3.63 2.96-6.59 6.6-6.59 1.76 0 3.42.69 4.66 1.94a6.55 6.55 0 0 1 1.93 4.66c0 3.64-2.96 6.59-6.59 6.59Zm3.6-4.93c-.2-.1-1.17-.58-1.35-.64-.18-.07-.31-.1-.44.1-.13.19-.51.64-.62.77-.12.13-.23.15-.42.05-.2-.1-.83-.31-1.58-.98a5.9 5.9 0 0 1-1.1-1.36c-.11-.2 0-.3.09-.4.09-.1.2-.24.3-.37.1-.12.13-.2.2-.34.06-.13.03-.25-.02-.35-.05-.1-.44-1.06-.6-1.45-.16-.38-.32-.33-.44-.33-.11 0-.24-.02-.37-.02-.13 0-.35.05-.53.25-.18.19-.7.68-.7 1.66s.72 1.93.82 2.06c.1.13 1.4 2.14 3.4 3 .48.2.85.33 1.14.42.48.15.91.13 1.26.08.38-.06 1.17-.48 1.34-.94.16-.46.16-.86.11-.94-.05-.09-.18-.14-.38-.24Z" fill="#D4AF37"/>
+  </svg>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
